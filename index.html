@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Allulu Alkheraiji | BA & QA Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  * { font-family: 'Poppins', sans-serif; }
+  body {
+    background: linear-gradient(135deg, #070d1b 0%, #0b1428 50%, #080f1e 100%);
+    min-height: 100vh;
+  }
+  .gradient-text {
+    background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+  .hover-lift { transition: all 0.3s ease; }
+  .hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(96, 165, 250, 0.18);
+    border-color: rgba(96, 165, 250, 0.25);
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+    transition: all 0.3s;
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.45);
+  }
+  .nav-dock {
+    background: rgba(7, 13, 27, 0.88);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  }
+  .nav-dock a.active {
+    background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+    color: white;
+  }
+  .skill-dot { background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%); }
+  section { scroll-margin-top: 80px; }
+  .fade-in { animation: fadeIn 0.8s ease-out; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.18;
+    z-index: -1;
+  }
+  .project-thumb { background: linear-gradient(135deg, #1e3a5f 0%, #1e1b4b 100%); }
+</style>
+</head>
+<body class="text-gray-100">
+ 
+<div class="blob" style="background: #1d4ed8; width: 300px; height: 300px; top: 10%; left: -100px;"></div>
+<div class="blob" style="background: #4f46e5; width: 400px; height: 400px; top: 40%; right: -150px;"></div>
+<div class="blob" style="background: #0e7490; width: 350px; height: 350px; bottom: 10%; left: 20%;"></div>
+ 
+<header class="fixed top-0 left-0 right-0 z-50 px-6 py-4 backdrop-blur-md bg-black/40 border-b border-white/5">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <h1 class="text-xl font-bold gradient-text">Allulu Alkheraiji</h1>
+    <nav class="hidden md:flex gap-8 text-sm font-medium">
+      <a href="#home" class="hover:text-blue-400 transition">Home</a>
+      <a href="#about" class="hover:text-blue-400 transition">About</a>
+      <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
+      <a href="#work" class="hover:text-blue-400 transition">Work</a>
+      <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+      <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+    </nav>
+  </div>
+</header>
+ 
+<section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20 relative">
+  <div class="max-w-4xl mx-auto text-center fade-in">
+    <div class="flex justify-center gap-4 mb-8">
+      <a href="https://linkedin.com/in/allulu-alkheraiji-9a6834273" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover-lift"><i class="fab fa-linkedin-in text-blue-400"></i></a>
+      <a href="mailto:allulualkheraiji@gmail.com" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover-lift"><i class="fas fa-envelope text-violet-400"></i></a>
+      <a href="tel:0536127504" class="w-12 h-12 rounded-full glass-card flex items-center justify-center hover-lift"><i class="fas fa-phone text-blue-400"></i></a>
+    </div>
+    <p class="text-lg text-gray-300 mb-4">Hello, I'm</p>
+    <h1 class="text-6xl md:text-7xl font-extrabold gradient-text mb-6">Allulu Alkheraiji</h1>
+    <p class="text-xl text-gray-300 mb-4 max-w-2xl mx-auto font-medium">Business Analysis & Quality Assurance</p>
+    <p class="text-base text-gray-400 mb-10 max-w-2xl mx-auto">Turning requirements into clear specifications — and validating every detail with quality in mind.</p>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <a href="#work" class="btn-primary text-white px-8 py-3 rounded-full font-medium shadow-lg">See My Work</a>
+      <a href="#about" class="px-8 py-3 rounded-full font-medium glass-card hover-lift">About Me</a>
+    </div>
+  </div>
+</section>
+ 
+<section id="about" class="py-20 px-6 relative">
+  <div class="max-w-5xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">Get to know me</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">About Me</h2>
+ 
+    <div class="glass-card rounded-2xl p-8 md:p-12 mb-8">
+      <p class="text-gray-200 leading-relaxed text-lg mb-5">
+        I'm an Information Technology graduate with a strong interest in <span class="gradient-text font-semibold">business analysis, product quality, and user-centered digital solutions</span>. What drives me is understanding business needs, clarifying requirements, and making sure every feature is delivered with the expected behavior and quality.
+      </p>
+      <p class="text-gray-200 leading-relaxed text-lg mb-5">
+        At <span class="font-semibold text-blue-400">SDAIA</span>, I worked across product and QA activities within Tawakkalna and Wakeb — from writing user stories and acceptance criteria, to reviewing UI/UX flows, creating test cases, executing regression testing, reporting defects, and validating APIs using Postman and Swagger.
+      </p>
+      <p class="text-gray-200 leading-relaxed text-lg">
+        I care about clarity, accuracy, and details. I enjoy bridging the gap between business, product, development, and QA teams by turning ideas into structured requirements and validating that the final implementation matches the intended user experience.
+      </p>
+    </div>
+ 
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+        <div class="w-14 h-14 mx-auto rounded-full btn-primary flex items-center justify-center mb-4"><i class="fas fa-file-signature text-white text-xl"></i></div>
+        <h3 class="font-bold text-lg mb-2">Requirement-Driven</h3>
+        <p class="text-gray-300 text-sm">I turn business needs into clear user stories, acceptance criteria, and product documentation.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+        <div class="w-14 h-14 mx-auto rounded-full btn-primary flex items-center justify-center mb-4"><i class="fas fa-vial-circle-check text-white text-xl"></i></div>
+        <h3 class="font-bold text-lg mb-2">Quality-Focused</h3>
+        <p class="text-gray-300 text-sm">I validate features through test cases, regression testing, API testing, and defect tracking.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6 text-center hover-lift">
+        <div class="w-14 h-14 mx-auto rounded-full btn-primary flex items-center justify-center mb-4"><i class="fas fa-users-gear text-white text-xl"></i></div>
+        <h3 class="font-bold text-lg mb-2">Cross-Functional</h3>
+        <p class="text-gray-300 text-sm">I work closely with product, design, development, and QA teams to support delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="experience" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">My Journey</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">Experience & Education</h2>
+ 
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass-card rounded-2xl p-8 hover-lift">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-full btn-primary flex items-center justify-center"><i class="fas fa-briefcase text-white"></i></div>
+          <span class="text-sm text-gray-500">Jan 2026 – May 2026</span>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Business Analysis & Quality Assurance Intern</h3>
+        <p class="text-violet-400 font-medium mb-4">Saudi Data & AI Authority (SDAIA) — Tawakkalna</p>
+        <ul class="text-gray-300 text-sm space-y-2">
+          <li class="flex gap-2"><i class="fas fa-check-circle text-blue-400 mt-1"></i> Analyzed business and user needs to define clear requirements and acceptance criteria</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-blue-400 mt-1"></i> Authored structured user stories for features across Wakeb and Messages</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-blue-400 mt-1"></i> Created and executed test cases in Azure DevOps based on requirements and expected behavior</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-blue-400 mt-1"></i> Conducted regression testing and validated UI flows, feature behavior, and edge cases</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-blue-400 mt-1"></i> Reported defects with clear reproduction steps, expected results, and actual results</li>
+          <li class="flex gap-2"><i class="fas fa-check-circle text-blue-400 mt-1"></i> Performed API testing using Postman and Swagger to verify system responses</li>
+        </ul>
+      </div>
+ 
+      <div class="glass-card rounded-2xl p-8 hover-lift">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-full btn-primary flex items-center justify-center"><i class="fas fa-graduation-cap text-white"></i></div>
+          <span class="text-sm text-gray-500">Aug 2022 – May 2026</span>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Bachelor of Information Technology</h3>
+        <p class="text-violet-400 font-medium mb-4">Princess Nourah bint Abdulrahman University</p>
+        <div class="flex items-center gap-2 mb-4 flex-wrap"><span class="px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 text-sm font-medium">GPA: 4.80 / 5.00 — First Class Honours</span></div>
+        <p class="text-gray-300 text-sm">Focused on software development, data analysis, and system design — building the technical foundation that helps me understand requirements, systems, testing, and product delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="work" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">Featured Work</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-4">BA & QA Work</h2>
+    <p class="text-center text-gray-300 mb-12 max-w-2xl mx-auto">A selection of requirements, testing, validation, and analysis work I contributed to during my internship at SDAIA.</p>
+ 
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12"><div class="text-center text-white"><i class="fas fa-clipboard-check text-6xl mb-4"></i><div class="text-sm font-semibold">Test Cases · Regression · Defects</div></div></div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3"><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">Quality Assurance</span><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">Tawakkalna</span><span class="text-xs text-gray-500">2026</span></div>
+          <h3 class="text-2xl font-bold mb-2">Feature Testing & Regression Validation</h3>
+          <p class="text-blue-400 font-medium text-sm mb-3">Validating product behavior against requirements and acceptance criteria</p>
+          <p class="text-gray-300 text-sm mb-4">Created and executed test cases using Azure DevOps, performed regression testing, validated UI behavior and edge cases, and reported defects with clear reproduction steps, expected results, and actual results to support product quality and release readiness.</p>
+          <div class="flex flex-wrap gap-2"><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Test Cases</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Regression Testing</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Bug Reporting</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Release Readiness</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex md:flex-row-reverse">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12"><div class="text-center text-white"><i class="fas fa-code-branch text-6xl mb-4"></i><div class="text-sm font-semibold">Postman · Swagger · Responses</div></div></div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3"><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">API Testing</span><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">QA</span></div>
+          <h3 class="text-2xl font-bold mb-2">API Validation Using Postman & Swagger</h3>
+          <p class="text-blue-400 font-medium text-sm mb-3">Verifying functionality, responses, and system behavior</p>
+          <p class="text-gray-300 text-sm mb-4">Performed API testing by reviewing endpoints in Swagger and validating requests and responses in Postman. Checked expected behavior, response structure, and status codes to ensure the backend functionality aligned with the feature requirements.</p>
+          <div class="flex flex-wrap gap-2"><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Postman</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Swagger</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Status Codes</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">System Validation</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12"><div class="text-center text-white"><i class="fas fa-list-check text-6xl mb-4"></i><div class="text-sm font-semibold">User Stories · AC · Flows</div></div></div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3"><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">Business Analysis</span><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">Wakeb + Messages</span></div>
+          <h3 class="text-2xl font-bold mb-2">Requirements & User Story Documentation</h3>
+          <p class="text-blue-400 font-medium text-sm mb-3">From business needs to developer-ready specifications</p>
+          <p class="text-gray-300 text-sm mb-4">Analyzed social interaction features such as Comments, Likes, Threads, and Message Reactions. Translated business and user needs into structured user stories, clear acceptance criteria, edge cases, and expected behavior to support development and QA validation.</p>
+          <div class="flex flex-wrap gap-2"><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Business Analysis</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">User Stories</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Acceptance Criteria</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Edge Cases</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex md:flex-row-reverse">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12"><div class="text-center text-white"><i class="fas fa-mobile-screen-button text-6xl mb-4"></i><div class="text-sm font-semibold">UI Flows · UX Review · Validation</div></div></div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3"><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">UI/UX Validation</span><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">Figma</span></div>
+          <h3 class="text-2xl font-bold mb-2">UI Flow Review & Feature Validation</h3>
+          <p class="text-blue-400 font-medium text-sm mb-3">Ensuring screens match requirements and expected user behavior</p>
+          <p class="text-gray-300 text-sm mb-4">Reviewed Figma designs and validated UI flows against requirements and acceptance criteria. Focused on expected behavior, usability details, empty states, confirmation messages, and consistency between product documentation and implemented screens.</p>
+          <div class="flex flex-wrap gap-2"><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Figma Review</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">UX Validation</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Flow Review</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Acceptance Criteria</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift mb-6">
+      <div class="md:flex">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12"><div class="text-center text-white"><i class="fas fa-mobile-screen text-6xl mb-3"></i><div class="flex justify-center gap-2"><i class="fas fa-arrow-right text-white text-2xl"></i><i class="fas fa-lock text-white text-2xl"></i><i class="fas fa-arrow-right text-white text-2xl"></i></div><i class="fas fa-mobile-screen text-6xl mt-3"></i></div></div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3"><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">Technical Study</span><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">Messages</span><span class="text-xs text-gray-500">April 2026</span></div>
+          <h3 class="text-2xl font-bold mb-2">Chat Transfer Solution Study</h3>
+          <p class="text-blue-400 font-medium text-sm mb-3">Analyzing secure conversation transfer between devices</p>
+          <p class="text-gray-300 text-sm mb-4">Conducted a structured study comparing Frontend-to-Frontend, Cloud Backup, and Backend Backup approaches. Benchmarked against WhatsApp, Signal, WeChat, and LINE, then documented trade-offs, risks, failure handling, and solution recommendations.</p>
+          <div class="flex flex-wrap gap-2"><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Benchmarking</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Technical Analysis</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Risk Analysis</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Documentation</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift">
+      <div class="md:flex md:flex-row-reverse">
+        <div class="md:w-2/5 project-thumb flex items-center justify-center p-12"><div class="text-center text-white"><i class="fas fa-chart-pie text-6xl mb-4"></i><div class="flex gap-4 justify-center text-sm font-semibold"><div><div class="text-2xl">5</div><div>KPIs</div></div><div><div class="text-2xl">14</div><div>Events</div></div><div><div class="text-2xl">4</div><div>Stories</div></div></div></div></div>
+        <div class="md:w-3/5 p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3"><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">Analytics</span><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">Wakeb</span></div>
+          <h3 class="text-2xl font-bold mb-2">Firebase Events & KPI Measurement Plan</h3>
+          <p class="text-blue-400 font-medium text-sm mb-3">Connecting user stories with measurable product behavior</p>
+          <p class="text-gray-300 text-sm mb-4">Built a measurement plan for the Comments feature by mapping Firebase events to user stories and defining KPIs such as comment open rate, creation rate, reply rate, delete rate, and average comments per post to support future analysis and decision-making.</p>
+          <div class="flex flex-wrap gap-2"><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Firebase Events</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">KPI Definition</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Behavior Tracking</span><span class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10">Data-Informed Decisions</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="skills" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">What I bring</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">Skills & Tools</h2>
+ 
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card rounded-2xl p-8">
+        <div class="text-center mb-6"><i class="fas fa-clipboard-list text-3xl gradient-text"></i><h3 class="text-xl font-bold mt-2">Business Analysis</h3></div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Requirements Analysis</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> User Stories & Acceptance Criteria</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Product Documentation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> User Flow Mapping</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Competitive Benchmarking</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> KPI & Firebase Event Mapping</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Agile & Scrum</div>
+        </div>
+      </div>
+ 
+      <div class="glass-card rounded-2xl p-8">
+        <div class="text-center mb-6"><i class="fas fa-vial text-3xl gradient-text"></i><h3 class="text-xl font-bold mt-2">Quality Assurance</h3></div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Test Case Design & Execution</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Regression Testing</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Bug Reporting & Defect Tracking</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> API Testing</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> UI Flow Validation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Feature Validation</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Release Readiness Support</div>
+        </div>
+      </div>
+ 
+      <div class="glass-card rounded-2xl p-8">
+        <div class="text-center mb-6"><i class="fas fa-toolbox text-3xl gradient-text"></i><h3 class="text-xl font-bold mt-2">Tools</h3></div>
+        <div class="space-y-3 text-sm">
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Azure DevOps</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Figma</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Postman & Swagger</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Firebase Analytics</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> SQL</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Power BI</div>
+          <div class="flex items-center gap-3"><span class="skill-dot w-2 h-2 rounded-full"></span> Microsoft Office</div>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="mt-12">
+      <h3 class="text-2xl font-bold text-center mb-6">Certifications</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fab fa-microsoft text-blue-400 mb-2 text-xl"></i><p class="text-xs font-medium">Azure AI Fundamentals</p><p class="text-xs text-gray-500">Microsoft</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fas fa-palette text-violet-400 mb-2 text-xl"></i><p class="text-xs font-medium">Designing UI/UX</p><p class="text-xs text-gray-500">Coursera · IBM</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fas fa-database text-blue-400 mb-2 text-xl"></i><p class="text-xs font-medium">Data Fundamentals</p><p class="text-xs text-gray-500">IBM</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fas fa-chart-bar text-violet-400 mb-2 text-xl"></i><p class="text-xs font-medium">Data Modeling in Power BI</p><p class="text-xs text-gray-500">Coursera · Microsoft</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fas fa-brain text-blue-400 mb-2 text-xl"></i><p class="text-xs font-medium">Intro to Modern AI</p><p class="text-xs text-gray-500">Cisco</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fas fa-network-wired text-violet-400 mb-2 text-xl"></i><p class="text-xs font-medium">Intro to Networks</p><p class="text-xs text-gray-500">Cisco</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fas fa-server text-blue-400 mb-2 text-xl"></i><p class="text-xs font-medium">Database Foundations</p><p class="text-xs text-gray-500">Oracle</p></div>
+        <div class="glass-card rounded-xl p-4 text-center hover-lift"><i class="fab fa-java text-violet-400 mb-2 text-xl"></i><p class="text-xs font-medium">Java Foundations</p><p class="text-xs text-gray-500">Oracle</p></div>
+      </div>
+    </div>
+ 
+    <div class="mt-12">
+      <h3 class="text-2xl font-bold text-center mb-6">Languages</h3>
+      <div class="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+        <div class="glass-card rounded-2xl p-6 text-center hover-lift"><div class="w-12 h-12 mx-auto rounded-full btn-primary flex items-center justify-center mb-3"><i class="fas fa-language text-white"></i></div><h4 class="font-bold text-lg mb-1">Arabic</h4><span class="text-xs px-3 py-1 rounded-full bg-cyan-900/40 text-cyan-400 font-medium">Native</span></div>
+        <div class="glass-card rounded-2xl p-6 text-center hover-lift"><div class="w-12 h-12 mx-auto rounded-full btn-primary flex items-center justify-center mb-3"><i class="fas fa-globe text-white"></i></div><h4 class="font-bold text-lg mb-1">English</h4><span class="text-xs px-3 py-1 rounded-full bg-sky-900/40 text-blue-400 font-medium">Fluent</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="contact" class="py-20 px-6 relative">
+  <div class="max-w-6xl mx-auto">
+    <p class="text-center text-gray-500 mb-2">Let's connect</p>
+    <h2 class="text-4xl md:text-5xl font-bold text-center gradient-text mb-12">Contact Me</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-2xl font-bold text-center mb-6">Talk to me</h3>
+        <div class="space-y-4">
+          <div class="glass-card rounded-2xl p-6 text-center hover-lift"><i class="fas fa-envelope text-2xl text-violet-400 mb-3"></i><h4 class="font-bold mb-1">Email</h4><p class="text-sm text-gray-300 mb-3">allulualkheraiji@gmail.com</p><a href="mailto:allulualkheraiji@gmail.com" class="text-blue-400 text-sm font-medium hover:underline">Write Me <i class="fas fa-play text-xs"></i></a></div>
+          <div class="glass-card rounded-2xl p-6 text-center hover-lift"><i class="fas fa-phone text-2xl text-blue-400 mb-3"></i><h4 class="font-bold mb-1">Call</h4><p class="text-sm text-gray-300 mb-3">0536127504</p><a href="tel:0536127504" class="text-violet-400 text-sm font-medium hover:underline">Call Now <i class="fas fa-play text-xs"></i></a></div>
+          <div class="glass-card rounded-2xl p-6 text-center hover-lift"><i class="fab fa-linkedin text-2xl text-blue-400 mb-3"></i><h4 class="font-bold mb-1">LinkedIn</h4><p class="text-sm text-gray-300 mb-3">allulu-alkheraiji</p><a href="https://linkedin.com/in/allulu-alkheraiji-9a6834273" target="_blank" class="text-violet-400 text-sm font-medium hover:underline">Connect <i class="fas fa-play text-xs"></i></a></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold text-center mb-6">Write Me your Message</h3>
+        <form class="space-y-4">
+          <div class="glass-card rounded-2xl p-4"><label class="text-xs text-gray-500">Name</label><input type="text" placeholder="Enter name" class="w-full bg-transparent outline-none mt-1 text-gray-100 placeholder-gray-400"/></div>
+          <div class="glass-card rounded-2xl p-4"><label class="text-xs text-gray-500">Mail</label><input type="email" placeholder="Enter email" class="w-full bg-transparent outline-none mt-1 text-gray-100 placeholder-gray-400"/></div>
+          <div class="glass-card rounded-2xl p-4"><label class="text-xs text-gray-500">Message</label><textarea placeholder="Write your Message" rows="6" class="w-full bg-transparent outline-none mt-1 text-gray-100 placeholder-gray-400 resize-none"></textarea></div>
+          <button type="submit" class="btn-primary text-white px-8 py-3 rounded-full font-medium shadow-lg">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<footer class="mt-20 py-12 px-6" style="background: linear-gradient(135deg, #070d1b 0%, #0b1428 100%); border-top: 1px solid rgba(255,255,255,0.07);">
+  <div class="max-w-6xl mx-auto text-center text-white">
+    <h3 class="text-3xl font-bold mb-6">Allulu Alkheraiji</h3>
+    <div class="flex justify-center gap-6 mb-6 text-sm flex-wrap"><a href="#home" class="hover:text-cyan-100">Home</a><a href="#about" class="hover:text-cyan-100">About</a><a href="#work" class="hover:text-cyan-100">Work</a><a href="#skills" class="hover:text-cyan-100">Skills</a><a href="#contact" class="hover:text-cyan-100">Contact</a></div>
+    <p class="text-sm opacity-80">© 2026 Allulu Alkheraiji. All rights reserved.</p>
+  </div>
+</footer>
+ 
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 nav-dock rounded-full px-4 py-3 flex gap-2 z-50">
+  <a href="#home" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition" data-section="home"><i class="fas fa-home text-gray-600"></i></a>
+  <a href="#about" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition" data-section="about"><i class="fas fa-user text-gray-600"></i></a>
+  <a href="#work" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition" data-section="work"><i class="fas fa-briefcase text-gray-600"></i></a>
+  <a href="#skills" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition" data-section="skills"><i class="fas fa-code text-gray-600"></i></a>
+  <a href="#contact" class="dock-link w-12 h-12 rounded-full flex items-center justify-center hover:bg-white/10 transition" data-section="contact"><i class="fas fa-comment text-gray-600"></i></a>
+</div>
+ 
+<script>
+  const sections = document.querySelectorAll('section');
+  const dockLinks = document.querySelectorAll('.dock-link');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+      const top = section.offsetTop - 100;
+      if (scrollY >= top) current = section.id;
+    });
+    dockLinks.forEach(link => {
+      link.classList.remove('active');
+      const icon = link.querySelector('i');
+      icon.classList.remove('text-white');
+      icon.classList.add('text-gray-600');
+      if (link.dataset.section === current) {
+        link.classList.add('active');
+        icon.classList.add('text-white');
+        icon.classList.remove('text-gray-600');
+      }
+    });
+  });
+</script>
+</body>
+</html>
